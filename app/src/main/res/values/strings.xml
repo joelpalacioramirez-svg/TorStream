@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">TorStream</string>
+    <string name="nav_convert">Convertir</string>
+    <string name="nav_history">Biblioteca</string>
+    <string name="nav_settings">Servicios</string>
+
+    <string name="hero_badge">MOTOR DIRECTO STREMIO</string>
+    <string name="hero_title">De torrent a stream directo en segundos</string>
+    <string name="hero_subtitle">Analiza enlaces magnet, archivos .torrent o hashes y conviértelos en enlaces reproducibles en Stremio.</string>
+
+    <string name="input_card_title">Fuente torrent o magnet</string>
+    <string name="input_placeholder">Pega un enlace magnet:, hash SHA-1 (40 car.) o URL HTTP directa…</string>
+    <string name="action_paste">Pegar</string>
+    <string name="action_pick_torrent">Archivo .torrent</string>
+    <string name="action_clear">Limpiar</string>
+    <string name="action_sample_cc">Probar CC</string>
+    <string name="action_convert">Convertir a enlace directo</string>
+    <string name="action_converting">Convirtiendo…</string>
+    <string name="action_open_stremio">Abrir en Stremio</string>
+    <string name="action_copy_url">Copiar enlace</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_play_external">Reproductor externo</string>
+    <string name="action_export_m3u">Exportar M3U</string>
+    <string name="action_copy_json">JSON Stremio</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_favorite">Favorito</string>
+    <string name="action_save_settings">Guardar configuración</string>
+    <string name="action_test_connection">Verificar cuenta</string>
+    <string name="action_clear_history">Vaciar historial</string>
+
+    <string name="mode_stremio_direct">Enlace Stremio directo</string>
+    <string name="mode_real_debrid">Real-Debrid</string>
+    <string name="mode_all_debrid">AllDebrid</string>
+    <string name="mode_torbox">TorBox</string>
+
+    <string name="history_title">Biblioteca de enlaces</string>
+    <string name="history_search_placeholder">Buscar por título, hash o calidad…</string>
+    <string name="history_empty_title">Aún no hay enlaces guardados</string>
+    <string name="history_empty_subtitle">Convierte un magnet, archivo .torrent o URL directa para tenerlo listo cuando quieras abrirlo en Stremio.</string>
+    <string name="history_go_convert">Ir al convertidor</string>
+    <string name="history_filter_all">Todos</string>
+    <string name="history_filter_favorites">Favoritos</string>
+    <string name="history_filter_direct">HTTPS</string>
+    <string name="history_filter_debrid">Debrid</string>
+
+    <string name="settings_title">Servicios de enlace</string>
+    <string name="settings_subtitle">Conecta tu cuenta Debrid personal para obtener enlaces HTTPS instantáneos y sin P2P, o usa el modo directo de Stremio sin clave.</string>
+    <string name="settings_privacy_note">Tus tokens API se guardan únicamente en este dispositivo con DataStore local y nunca se envían a terceros.</string>
+    <string name="settings_active_provider">Proveedor predeterminado</string>
+    <string name="settings_api_key_label">Token API</string>
+    <string name="settings_api_key_hint">Pega tu clave API personal</string>
+    <string name="settings_preferences_title">Preferencias de reproducción</string>
+    <string name="settings_auto_copy">Copiar automáticamente al convertir</string>
+    <string name="settings_prefer_stremio">Priorizar Stremio al reproducir</string>
+    <string name="settings_auto_filter_video">Seleccionar solo archivos de video</string>
+    <string name="settings_theme_dark">Tema oscuro cinematográfico</string>
+    <string name="settings_stremio_status_installed">Stremio detectado en el dispositivo</string>
+    <string name="settings_stremio_status_missing">Stremio no detectado (se usará selector)</string>
+
+    <string name="msg_copied">Enlace copiado al portapapeles</string>
+    <string name="msg_json_copied">JSON de stream para Stremio copiado</string>
+    <string name="msg_m3u_copied">Lista M3U copiada al portapapeles</string>
+    <string name="msg_clipboard_empty">El portapapeles está vacío</string>
+    <string name="msg_invalid_input">Introduce un enlace magnet:, hash válido o URL HTTP(S)</string>
+    <string name="msg_torrent_parsed">Archivo .torrent analizado correctamente</string>
+    <string name="msg_torrent_error">No se pudo leer el archivo .torrent</string>
+    <string name="msg_settings_saved">Configuración guardada localmente</string>
+    <string name="msg_history_cleared">Historial eliminado</string>
+    <string name="msg_no_player">No se encontró una aplicación compatible para abrir este enlace</string>
+
+    <string name="cd_hero_art">Ilustración de conversión torrent a streaming directo</string>
+    <string name="cd_empty_art">Ilustración de biblioteca vacía</string>
+    <string name="cd_paste">Pegar desde portapapeles</string>
+    <string name="cd_clear">Limpiar campo</string>
+    <string name="cd_pick_torrent">Seleccionar archivo torrent</string>
+    <string name="cd_back">Volver atrás</string>
+    <string name="cd_toggle_password">Mostrar u ocultar token API</string>
+    <string name="cd_favorite">Marcar como favorito</string>
+    <string name="cd_delete">Eliminar entrada</string>
+    <string name="cd_copy">Copiar enlace</string>
+    <string name="cd_share">Compartir enlace</string>
+</resources>

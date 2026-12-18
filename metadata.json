@@ -1,0 +1,6 @@
+{
+  "name": "TorStream",
+  "description": "Convierte enlaces magnet, archivos .torrent y hashes en enlaces directos reproducibles en Stremio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
